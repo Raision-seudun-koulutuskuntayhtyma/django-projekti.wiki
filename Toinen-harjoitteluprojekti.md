@@ -24,11 +24,28 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - GitHub Desktopissa on nappi "Open in Visual Studio Code". Paina sitä.
 
 4. Luo venv
+   - Avaa VS Codessa Terminal-ikkuna ja kirjoita sinne:
+     ```sh
+     python -m venv venv
+     ```
 
 5. Varmista että venv on VS Codessa aktiivinen
+   - Luo projektiisi jokin Python-tiedosto, esim. `main.py`, jotta
+     VS Code tunnistaa projektin Python-projektiksi
+   - VS Coden pitäisi sanoa, että se löysi venv-hakemiston ja kysyä
+     että aktvoidaanko se.  Valitse "Yes"
+   - Venvin aktiivisuus näkyy alhaalta siniseltä riviltä tekstistä
+     "Python VER 64-bit ('venv': venv)"
+   - Jos VS Code ei itse löydä venv-hakemistoa, niin aktivoi venv itse...
+   - Avaa uusi Terminal-ikkuna ja varmista, että promptissa on
+     vihreä teksti `(venv)` 
 
 6. Asenna Django venviin
-```sh
-pip install django
-```
+   ```sh
+   pip install django
+   ```
 
+7. Tee Django-projekti
+   ```sh
+   django-admin startproject
+   ```
