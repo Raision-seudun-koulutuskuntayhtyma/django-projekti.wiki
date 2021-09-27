@@ -11,4 +11,4 @@ https://docs.djangoproject.com/en/3.2/
 ## Toinen harjoitteluprojekti
 
 
-[Toinen harjoitteluprojekti](../Toinen-harjoitteluprojekti/)
+[Toinen harjoitteluprojekti](Toinen-harjoitteluprojekti)
