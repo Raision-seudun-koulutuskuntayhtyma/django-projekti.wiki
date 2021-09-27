@@ -11,10 +11,10 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 Kun olet saanut ensimmäiset kolme ominaisuutta tehtyä,
 niin voit jatkaa lisäominaisuuksilla alta:
 
-4. Tehtävällä on otsikon lisäksi kuvaus ja "valmis"-totuusarvo (boolean)
+4. Tehtävällä on otsikon lisäksi kuvaus ja "tehty"-totuusarvo (boolean)
 5. Yksittäisellä TODO-tehtävällä oma sivu, jossa näytetään tehtävän kuvaus
    - Etusivulta on linkit jokaisesta TODO-tehtävästä niiden omalle sivulleen
-6. Tehdyt TODO-tehtävät yliviivataan listauksessa
+6. Tehdyt TODO-tehtävät yliviivataan listauksessa (eli kun tehty=True)
 
 7. TODO-tehtävän sivulla käytetään Djangon templateja (katsotaan tätä ma 4.10.2021)
 
