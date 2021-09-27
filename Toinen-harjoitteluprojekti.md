@@ -13,6 +13,7 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - Etusivulta on linkit jokaisesta TODO-tehtävästä niiden omalle sivulleen
 6. Tehdyt TODO-tehtävät yliviivataan listauksessa
 
+7. TODO-tehtävän sivulla käytetään Djangon templateja (katsotaan tätä ma 4.10.2021)
 
 ## Ohjeita
 
