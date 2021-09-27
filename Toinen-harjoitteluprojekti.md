@@ -7,3 +7,19 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 1. Tehtävät tallennetaan tietokantaan
 2. Tehtäviä voi lisätä, poistaa ja muokata Django Admin -käyttöliittymästä
 3. Tehtävälistaus näytetään etusivulla
+
+## Ohjeita
+
+1. Mene GitHubin etusivulle ja tee uusi projekti "New"-napista
+   - Syötä projektille nimi, esim. "todo-app"
+   - Valitse julkinen tai yksityinen
+   - Lisää README ja gitignore
+   - Valitse gitignore-pohjaksi Python
+   - Paina lopuksi "Create Project"
+
+2. Kloonaa projekti GitHubista omalle koneelle
+
+3. Avaa projekti Visual Studio Codessa
+
+4. Luo venv
+
