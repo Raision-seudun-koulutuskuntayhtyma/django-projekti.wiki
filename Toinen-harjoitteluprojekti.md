@@ -77,6 +77,12 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - Koko osoite on siis http://127.0.0.1:8000/admin/
 
 11. Luo models.py
+    ```python
+    from django.db import models
+
+    class Tehtava(models.Model):
+        ...
+    ```
 
 12. Lisää sovelluksesi INSTALLED_APPS:iin
     - Avaa `settings.py` ja etsi `INSTALLED_APPS`-kohta
@@ -89,8 +95,12 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 13. Luo migraatiot
 
     ```
-    makemigrations
+    python manage.py makemigrations todomanager
     ```
+
+    - *Vinkki 1*: Edellisen komennon saa painamalla ylänuolta
+    - *Vinkki 2*: Älä sulje terminaali-ikkunaa, joka on oikeassa hakemistossa
+      niin et joudu ajamaan `cd`-komentoa uudelleen
 
 14. Aja migraatiot
 
