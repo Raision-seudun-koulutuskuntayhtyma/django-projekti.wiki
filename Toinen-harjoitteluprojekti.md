@@ -49,3 +49,17 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    ```sh
    django-admin startproject todomanager
    ```
+
+8. Aja migraatiot
+   ```sh
+   python manage.py migrate
+   ```
+
+9. Luo ylläpitokäyttäjä
+   ```sh
+   python manage.py createsuperuser
+   ```
+   - Voit käyttää mitä vaan käyttäjätunnusta, esim. "admin"
+   - Email-kentän voi jättää tyhjäksi
+   - Salasanaksi voi laittaa myös mitä vain, esim. "admin"
+   - HUOM. Salasanakenttään kirjoittaessa näytölle ei tulostu mitään
