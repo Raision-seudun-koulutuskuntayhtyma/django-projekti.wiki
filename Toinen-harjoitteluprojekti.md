@@ -52,8 +52,10 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 8. Aja migraatiot
    ```sh
+   cd todomanager
    python manage.py migrate
    ```
+   missä "todomanager" on siis edellisessä kohdassa käytetty nimi
 
 9. Luo ylläpitokäyttäjä
    ```sh
