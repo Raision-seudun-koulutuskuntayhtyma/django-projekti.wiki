@@ -8,9 +8,9 @@ Tässä repossa on yksinkertainen verkkokauppa-projektin runko.
 
 https://docs.djangoproject.com/en/3.2/
 
-## Toinen harjoitteluprojekti
+## Toinen harjoitteluprojekti (TODO-sovellus)
 
-Tehdään yksinkertainen TODO-applikaatio Djangolla.
+Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 Ominaisuudet:
 1. Tehtävät tallennetaan tietokantaan
