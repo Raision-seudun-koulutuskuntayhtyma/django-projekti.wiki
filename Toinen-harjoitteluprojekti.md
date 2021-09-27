@@ -18,8 +18,16 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - Paina lopuksi "Create Project"
 
 2. Kloonaa projekti GitHubista omalle koneelle
+   - "Code"-napin takaa löytyy "Open with GitHub Desktop"
 
 3. Avaa projekti Visual Studio Codessa
 
 4. Luo venv
+
+5. Varmista että venv on VS Codessa aktiivinen
+
+6. Asenna Django venviin
+```sh
+pip install django
+```
 
