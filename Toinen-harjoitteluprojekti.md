@@ -11,6 +11,7 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 ## Ohjeita
 
 1. Mene GitHubin etusivulle ja tee uusi projekti "New"-napista
+
    - Syötä projektille nimi, esim. "todo-app"
    - Valitse julkinen tai yksityinen
    - Lisää README ja gitignore
@@ -18,18 +19,22 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - Paina lopuksi "Create Project"
 
 2. Kloonaa projekti GitHubista omalle koneelle
+
    - "Code"-napin takaa löytyy "Open with GitHub Desktop"
 
 3. Avaa projekti Visual Studio Codessa
+
    - GitHub Desktopissa on nappi "Open in Visual Studio Code". Paina sitä.
 
 4. Luo venv
+
    - Avaa VS Codessa Terminal-ikkuna ja kirjoita sinne:
      ```sh
      python -m venv venv
      ```
 
 5. Varmista että venv on VS Codessa aktiivinen
+
    - Luo projektiisi jokin Python-tiedosto, esim. `main.py`, jotta
      VS Code tunnistaa projektin Python-projektiksi
    - VS Coden pitäisi sanoa, että se löysi venv-hakemiston ja kysyä
@@ -58,9 +63,11 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    missä `todomanager` on siis edellisessä kohdassa käytetty nimi
 
 9. Luo ylläpitokäyttäjä
+
    ```sh
    python manage.py createsuperuser
    ```
+
    - Voit käyttää mitä vaan käyttäjätunnusta, esim. "admin"
    - Email-kentän voi jättää tyhjäksi
    - Salasanaksi voi laittaa myös mitä vain, esim. "admin"
@@ -68,13 +75,13 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 10. Tarkista, että pääset Django Admin -käyttöliittymään
 
-   - Käynnistä Djangon kehitysserveri:
-     ```sh
-     python manage.py runserver
-     ```
-   - Mene runserverin tulostamaan linkkin (ctrl+klikkaus)
-   - Lisää osoitteen loppuun `/admin/`
-   - Koko osoite on siis http://127.0.0.1:8000/admin/
+    - Käynnistä Djangon kehitysserveri:
+      ```sh
+      python manage.py runserver
+      ```
+    - Mene runserverin tulostamaan linkkin (ctrl+klikkaus)
+    - Lisää osoitteen loppuun `/admin/`
+    - Koko osoite on siis http://127.0.0.1:8000/admin/
 
 11. Luo models.py
     ```python
