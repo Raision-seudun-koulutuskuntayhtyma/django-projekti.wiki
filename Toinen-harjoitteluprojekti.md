@@ -79,8 +79,14 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 11. Luo models.py
 
 12. Lisää sovelluksesi INSTALLED_APPS:iin
+    - Avaa `settings.py` ja etsi `INSTALLED_APPS`-kohta
+    - Lisää listan loppuun oman appisi nimi, esim. "todomanager"
+    - Tallenna
+    
+    Sovellus pitää olla INSTALLED_APPS:ssa, jotta Django osaa etsiä
+    uusia modeleita siitä, esim. migraatioita luodessa.
 
-13. Tee migraatiot
+13. Luo migraatiot
 
     ```
     makemigrations
