@@ -47,5 +47,5 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 7. Tee Django-projekti
    ```sh
-   django-admin startproject
+   django-admin startproject todos
    ```
