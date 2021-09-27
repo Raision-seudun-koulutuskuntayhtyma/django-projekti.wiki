@@ -138,3 +138,6 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
     ```
 
 16. Katso että pääset muokkaamaan tehtäviä Django Adminissa
+
+    - **HUOM!** runserver pitää käynnistää uudestaan, että
+      Django huomaa uuden admin.py-tiedoston
