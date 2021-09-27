@@ -8,6 +8,12 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 2. Tehtäviä voi lisätä, poistaa ja muokata Django Admin -käyttöliittymästä
 3. Tehtävälistaus näytetään etusivulla
 
+4. Tehtävällä on otsikon lisäksi kuvaus ja "valmis"-totuusarvo (boolean)
+5. Yksittäisellä TODO-tehtävällä oma sivu, jossa näytetään tehtävän kuvaus
+   - Etusivulta on linkit jokaisesta TODO-tehtävästä niiden omalle sivulleen
+6. Tehdyt TODO-tehtävät yliviivataan listauksessa
+
+
 ## Ohjeita
 
 1. Mene GitHubin etusivulle ja tee uusi projekti "New"-napista
