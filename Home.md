@@ -8,5 +8,7 @@ Tässä repossa on yksinkertainen verkkokauppa-projektin runko.
 
 https://docs.djangoproject.com/en/3.2/
 
-## Toinen harjoitteluprojekti (TODO-sovellus)
+## Toinen harjoitteluprojekti
 
+
+[Toinen harjoitteluprojekti](../Toinen-harjoitteluprojekti/)
