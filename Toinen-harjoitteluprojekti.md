@@ -94,7 +94,10 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
     from django.db import models
 
     class Tehtava(models.Model):
-        ...
+        otsikko = models.CharField(max_length=200)
+
+        def __str__(self):
+            return self.otsikko
     ```
 
 12. Lisää sovelluksesi INSTALLED_APPS:iin
@@ -107,7 +110,7 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 13. Luo migraatiot
 
-    ```
+    ```sh
     python manage.py makemigrations todomanager
     ```
 
@@ -117,10 +120,21 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
 
 14. Aja migraatiot
 
-    ```
-    migrate
+    ```sh
+    python manage.py migrate
     ```
 
-15. Tee admin.py
+15. Luo admin.py
+
+    ```python
+    from django.contrib import admin
+
+    from .models import Tuote
+
+    class TehtavaAdmin(admin.ModelAdmin):
+        fields = ["nimi", "hinta"]
+
+    admin.site.register(Tehtava, TehtavaAdmin)
+    ```
 
 16. Katso että pääset muokkaamaan tehtäviä Django Adminissa
