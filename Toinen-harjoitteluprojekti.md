@@ -65,3 +65,33 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - Email-kentän voi jättää tyhjäksi
    - Salasanaksi voi laittaa myös mitä vain, esim. "admin"
    - HUOM. Salasanakenttään kirjoittaessa näytölle ei tulostu mitään
+
+10. Tarkista, että pääset Django Admin -käyttöliittymään
+
+   - Käynnistä Djangon kehitysserveri:
+     ```sh
+     python manage.py runserver
+     ```
+   - Mene runserverin tulostamaan linkkin (ctrl+klikkaus)
+   - Lisää osoitteen loppuun `/admin/`
+   - Koko osoite on siis http://127.0.0.1:8000/admin/
+
+11. Luo models.py
+
+12. Lisää sovelluksesi INSTALLED_APPS:iin
+
+13. Tee migraatiot
+
+    ```
+    makemigrations
+    ```
+
+14. Aja migraatiot
+
+    ```
+    migrate
+    ```
+
+15. Tee admin.py
+
+16. Katso että pääset muokkaamaan tehtäviä Django Adminissa
