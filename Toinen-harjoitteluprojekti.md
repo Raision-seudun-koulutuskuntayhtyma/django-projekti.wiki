@@ -21,6 +21,7 @@ Tehdään yksinkertainen TODO-sovellus Djangolla.
    - "Code"-napin takaa löytyy "Open with GitHub Desktop"
 
 3. Avaa projekti Visual Studio Codessa
+   - GitHub Desktopissa on nappi "Open in Visual Studio Code". Paina sitä.
 
 4. Luo venv
 
