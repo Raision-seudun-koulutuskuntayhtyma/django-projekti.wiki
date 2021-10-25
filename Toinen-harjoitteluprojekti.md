@@ -166,32 +166,32 @@ pip install django-debug-toolbar
 
 2. Tee seuraavat muutokset `settings.py`-tiedostoon:
 
-* JS-mimetyyppi (tarvitaan vain Windows-ympäristössä):
-  ```python
-  import mimetypes
-  mimetypes.add_type('application/javascript', '.js', True)
-  ```
+   * JS-mimetyyppi (tarvitaan vain Windows-ympäristössä):
+     ```python
+     import mimetypes
+     mimetypes.add_type('application/javascript', '.js', True)
+     ```
 
-* Sisäisten IP:eiden lista:
-  ```python
-  INTERNAL_IPS = ['127.0.0.1']
-  ```
+   * Sisäisten IP:eiden lista:
+     ```python
+     INTERNAL_IPS = ['127.0.0.1']
+     ```
  
-* Lisää `debug_toolbar`-sovellus `INSTALLED_APPS`-listaan:
-  ```python
-  INSTALLED_APPS = [
-      ...
-      'debug_toolbar',
-  ]
-  ```
+   * Lisää `debug_toolbar`-sovellus `INSTALLED_APPS`-listaan:
+     ```python
+     INSTALLED_APPS = [
+         ...
+         'debug_toolbar',
+     ]
+     ```
 
-* Lisää `DebugToobarMiddleware` `MIDDLEWARE`-listan **alkuun**:
-  ```python
-  MIDDLEWARE = [
-      'debug_toolbar.middleware.DebugToolbarMiddleware',
-      ...
-  ]
-  ```
+   * Lisää `DebugToobarMiddleware` `MIDDLEWARE`-listan **alkuun**:
+     ```python
+     MIDDLEWARE = [
+         'debug_toolbar.middleware.DebugToolbarMiddleware',
+         ...
+     ]
+     ```
 
 ```
 +import debug_toolbar
