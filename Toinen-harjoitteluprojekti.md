@@ -203,3 +203,11 @@ osaksi Django-projektia.  Sen asentaminen tapahtuu seuraavasti:
        path('__debug__/', include(debug_toolbar.urls)),
    ]
    ```
+
+4. Lataa jokin sivuistasi uudelleen selaimessa painamalla **CTRL + F5**.
+   Pelkkä sivun lataaminen uudelleen ei välttämättä riitä vaan vaaditaan
+   tuo CTRL lisäksi.
+
+HUOM!  Sivun lähdekoodissa pitää olla `<body>` ja `</body>`, jotta
+debug-toolbar toimisi.
+
