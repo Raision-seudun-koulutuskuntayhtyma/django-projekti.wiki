@@ -157,12 +157,12 @@ osaksi Django-projektia.  Sen asentaminen tapahtuu seuraavasti:
 
 1. Asenna `django-debug-toobar`-paketti virtuaaliympäristöön.
 
-HUOM! Varmista, että olet venv:ssä, eli vihreä `(venv)`-teksti
-on näkyvissä rivin alussa, ennen kuin kirjoitat komennon.
+   HUOM! Varmista, että olet venv:ssä, eli vihreä `(venv)`-teksti
+   on näkyvissä rivin alussa, ennen kuin kirjoitat komennon.
 
-```sh
-pip install django-debug-toolbar
-```
+   ```sh
+   pip install django-debug-toolbar
+   ```
 
 2. Tee seuraavat muutokset `settings.py`-tiedostoon:
 
