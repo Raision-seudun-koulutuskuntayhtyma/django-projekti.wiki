@@ -169,7 +169,7 @@ osaksi Django-projektia.  Sen asentaminen tapahtuu seuraavasti:
    * JS-mimetyyppi (tarvitaan vain Windows-ympäristössä):
      ```python
      import mimetypes
-     mimetypes.add_type('application/javascript', '.js', True)
+     mimetypes.add_type('application/javascript', '.js')
      ```
 
    * Sisäisten IP:eiden lista:
