@@ -193,18 +193,13 @@ pip install django-debug-toolbar
      ]
      ```
 
-```
-+import debug_toolbar
- from django.contrib import admin
--from django.urls import path
-+from django.urls import include, path
+3. Lisää debug-toolbar `urls.py`-tiedostoon:
+   ```python
+   import debug_toolbar
+   from django.urls import include, path
  
- from . import views
- 
-@@ -22,4 +23,5 @@ urlpatterns = [
-     path('', views.todo_listaus, name='tehtavalistaus'),
-     path('tehtava/<int:tehtava_id>/', views.todo_tehtava, name='yks_tehtava'),
-     path('admin/', admin.site.urls),
-+    path('__debug__/', include(debug_toolbar.urls)),
- ]
-```
+   urlpatterns = [
+       ...
+       path('__debug__/', include(debug_toolbar.urls)),
+   ]
+   ```
