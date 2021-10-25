@@ -20,6 +20,10 @@ niin voit jatkaa lisäominaisuuksilla alta:
 
 ## Ohjeita
 
+### Ensimmäiset askeleet
+
+Näillä ohjeilla pääset alkuun TODO-sovelluksen kanssa.
+
 1. Mene GitHubin etusivulle ja tee uusi projekti "New"-napista
 
    - Syötä projektille nimi, esim. "todo-app"
@@ -145,3 +149,19 @@ niin voit jatkaa lisäominaisuuksilla alta:
 
     - **HUOM!** runserver pitää käynnistää uudestaan, että
       Django huomaa uuden admin.py-tiedoston
+
+### Django Debug Toolbar
+
+Django Debug Toolbar on hyödyllinen apuväline, jonka voit asentaa
+osaksi Django-projektia.  Sen asentaminen tapahtuu seuraavasti:
+
+1. Asenna `django-debug-toobar`-paketti virtuaaliympäristöön.
+
+HUOM! Varmista, että olet venv:ssä, eli vihreä `(venv)`-teksti
+on näkyvissä rivin alussa, ennen kuin kirjoitat komennon.
+
+```sh
+pip install django-debug-toolbar
+```
+
+2. Tee seuraavat muutokset `settings.py`-tiedostoon:
